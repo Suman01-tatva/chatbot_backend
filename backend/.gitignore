@@ -2,3 +2,4 @@
 *.faiss
 *.hash
 *.pkl
+*.env
